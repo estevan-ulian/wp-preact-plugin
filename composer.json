@@ -1,0 +1,10 @@
+{
+    "require": {
+        "symfony/filesystem": "^7.3",
+        "symfony/finder": "^7.3",
+        "symfony/console": "^7.3"
+    },
+    "scripts": {
+        "build": "php Build.php"
+    }
+}
