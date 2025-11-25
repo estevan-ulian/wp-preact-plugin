@@ -6,6 +6,8 @@ A WordPress plugin with Preact frontend integration using Vite.
 
 This plugin provides the basic setup to integrate a Preact application into a WordPress site. It enables you to create modern and reactive interfaces using Preact technology within WordPress and use them through shortcodes.
 
+![Example](.github/images/example.png)
+
 ## ✨ Features
 
 - ⚡ **Preact + Vite**: Fast builds and lightweight application
