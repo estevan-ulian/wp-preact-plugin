@@ -1,0 +1,4 @@
+{
+  "include": ["main.php", "index.php", "includes", "assets"],
+  "exclude": ["assets/index.html"]
+}
